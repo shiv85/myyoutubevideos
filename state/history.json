@@ -17,7 +17,8 @@
     "Emperor Ashoka and the Kalinga war",
     "Ashoka's rock edicts and the decipherment of Brahmi by James Prinsep",
     "The Lion Capital of Ashoka at Sarnath",
-    "Sanchi Stupa and its carved gateways"
+    "Sanchi Stupa and its carved gateways",
+    "Takshashila: one of the world's earliest centres of learning"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -37,7 +38,8 @@
     "सम्राट अशोक और कलिंग युद्ध: एक विनाशकारी युद्ध जिसने बदला भारत का इतिहास",
     "अशोक के शिलालेख और जेम्स प्रिंसेप: ब्राह्मी लिपि के रहस्य का खुलासा",
     "सारनाथ का सिंह स्तंभ: अशोक के सबसे महान प्रतीक और राष्ट्रीय प्रतीक चिन्ह का इतिहास",
-    "सांची का महान स्तूप: पत्थरों पर उकेरी बौद्ध कला और इतिहास की अमर गाथा"
+    "सांची का महान स्तूप: पत्थरों पर उकेरी बौद्ध कला और इतिहास की अमर गाथा",
+    "तक्षशिला: प्राचीन भारत का पहला विश्वविद्यालय और ज्ञान का महान केंद्र"
   ],
   "videos": [
     {
@@ -182,6 +184,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 12.05,
       "title": "सांची का महान स्तूप: पत्थरों पर उकेरी बौद्ध कला और इतिहास की अमर गाथा",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Takshashila: one of the world's earliest centres of learning",
+      "date": "2026-12-06",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 12.06,
+      "title": "तक्षशिला: प्राचीन भारत का पहला विश्वविद्यालय और ज्ञान का महान केंद्र",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
