@@ -21,7 +21,8 @@
     "Takshashila: one of the world's earliest centres of learning",
     "Nalanda Mahavihara: rise and destruction of a great university",
     "The Indo-Greek kings and King Menander (Milinda)",
-    "Kanishka and the Kushan Empire"
+    "Kanishka and the Kushan Empire",
+    "Gandhara art: where Greek and Indian styles met"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -45,7 +46,8 @@
     "तक्षशिला: प्राचीन भारत का पहला विश्वविद्यालय और ज्ञान का महान केंद्र",
     "नालंदा विश्वविद्यालय: प्राचीन भारत के महान विद्या केंद्र का उत्थान और पतन",
     "इंडो-ग्रीक राजा और मेनांडर: उत्तर-पश्चिम भारत में यूनानी राजवंश और मिलिंदपन्ह",
-    "कनिष्क और कुषाण साम्राज्य: रेशम मार्ग का नियंत्रण और बौद्ध धर्म का स्वर्ण युग"
+    "कनिष्क और कुषाण साम्राज्य: रेशम मार्ग का नियंत्रण और बौद्ध धर्म का स्वर्ण युग",
+    "गांधार कला: जब यूनानी शिल्पकला और भारतीय बौद्ध दर्शन का हुआ संगम"
   ],
   "videos": [
     {
@@ -222,6 +224,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 12.34,
       "title": "कनिष्क और कुषाण साम्राज्य: रेशम मार्ग का नियंत्रण और बौद्ध धर्म का स्वर्ण युग",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Gandhara art: where Greek and Indian styles met",
+      "date": "2026-12-12",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 11.87,
+      "title": "गांधार कला: जब यूनानी शिल्पकला और भारतीय बौद्ध दर्शन का हुआ संगम",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
