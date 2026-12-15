@@ -24,7 +24,8 @@
     "Kanishka and the Kushan Empire",
     "Gandhara art: where Greek and Indian styles met",
     "Mathura school of sculpture",
-    "The Satavahana dynasty of the Deccan"
+    "The Satavahana dynasty of the Deccan",
+    "Kharavela and the Hathigumpha inscription"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -51,7 +52,8 @@
     "कनिष्क और कुषाण साम्राज्य: रेशम मार्ग का नियंत्रण और बौद्ध धर्म का स्वर्ण युग",
     "गांधार कला: जब यूनानी शिल्पकला और भारतीय बौद्ध दर्शन का हुआ संगम",
     "मथुरा कला शैली: लाल बलुआ पत्थर पर उकेरी गई भारतीय मूर्तिकला का इतिहास",
-    "सातवाहन राजवंश: दक्कन के महान शासक और प्राचीन भारत का स्वर्ण काल"
+    "सातवाहन राजवंश: दक्कन के महान शासक और प्राचीन भारत का स्वर्ण काल",
+    "सम्राट खारवेल और हाथीगुम्फा अभिलेख: कलिंग के महाप्रतापी राजा का अनूठा इतिहास"
   ],
   "videos": [
     {
@@ -252,6 +254,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 12.3,
       "title": "सातवाहन राजवंश: दक्कन के महान शासक और प्राचीन भारत का स्वर्ण काल",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Kharavela and the Hathigumpha inscription",
+      "date": "2026-12-15",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 12.06,
+      "title": "सम्राट खारवेल और हाथीगुम्फा अभिलेख: कलिंग के महाप्रतापी राजा का अनूठा इतिहास",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
