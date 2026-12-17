@@ -26,7 +26,8 @@
     "Mathura school of sculpture",
     "The Satavahana dynasty of the Deccan",
     "Kharavela and the Hathigumpha inscription",
-    "The Sangam age of Tamilakam"
+    "The Sangam age of Tamilakam",
+    "Cholas, Cheras and Pandyas in the Sangam period"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -55,7 +56,8 @@
     "मथुरा कला शैली: लाल बलुआ पत्थर पर उकेरी गई भारतीय मूर्तिकला का इतिहास",
     "सातवाहन राजवंश: दक्कन के महान शासक और प्राचीन भारत का स्वर्ण काल",
     "सम्राट खारवेल और हाथीगुम्फा अभिलेख: कलिंग के महाप्रतापी राजा का अनूठा इतिहास",
-    "संगम काल: प्राचीन तमिलकम का स्वर्णिम युग, चेर, चोल, पांड्य और समुद्री व्यापार"
+    "संगम काल: प्राचीन तमिलकम का स्वर्णिम युग, चेर, चोल, पांड्य और समुद्री व्यापार",
+    "मुवेंदिर: संगम युग के तीन मुकुटधारी राजा, चेर, चोल और पांड्य का इतिहास"
   ],
   "videos": [
     {
@@ -272,6 +274,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 12.12,
       "title": "संगम काल: प्राचीन तमिलकम का स्वर्णिम युग, चेर, चोल, पांड्य और समुद्री व्यापार",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Cholas, Cheras and Pandyas in the Sangam period",
+      "date": "2026-12-17",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 11.94,
+      "title": "मुवेंदिर: संगम युग के तीन मुकुटधारी राजा, चेर, चोल और पांड्य का इतिहास",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
