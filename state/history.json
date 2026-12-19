@@ -28,7 +28,8 @@
     "Kharavela and the Hathigumpha inscription",
     "The Sangam age of Tamilakam",
     "Cholas, Cheras and Pandyas in the Sangam period",
-    "Indo-Roman trade and the port of Muziris"
+    "Indo-Roman trade and the port of Muziris",
+    "Arikamedu: an ancient Indo-Roman trading post"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -59,7 +60,8 @@
     "सम्राट खारवेल और हाथीगुम्फा अभिलेख: कलिंग के महाप्रतापी राजा का अनूठा इतिहास",
     "संगम काल: प्राचीन तमिलकम का स्वर्णिम युग, चेर, चोल, पांड्य और समुद्री व्यापार",
     "मुवेंदिर: संगम युग के तीन मुकुटधारी राजा, चेर, चोल और पांड्य का इतिहास",
-    "मुज़िरिस और भारत-रोम व्यापार: जब भारतीय मसालों के बदले रोम ने बहाया सोना"
+    "मुज़िरिस और भारत-रोम व्यापार: जब भारतीय मसालों के बदले रोम ने बहाया सोना",
+    "अरिकामेडु: प्राचीन भारत और रोमन साम्राज्य का ऐतिहासिक व्यापारिक बंदरगाह"
   ],
   "videos": [
     {
@@ -292,6 +294,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 13.16,
       "title": "मुज़िरिस और भारत-रोम व्यापार: जब भारतीय मसालों के बदले रोम ने बहाया सोना",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Arikamedu: an ancient Indo-Roman trading post",
+      "date": "2026-12-19",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 12.07,
+      "title": "अरिकामेडु: प्राचीन भारत और रोमन साम्राज्य का ऐतिहासिक व्यापारिक बंदरगाह",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
