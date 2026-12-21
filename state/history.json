@@ -30,7 +30,8 @@
     "Cholas, Cheras and Pandyas in the Sangam period",
     "Indo-Roman trade and the port of Muziris",
     "Arikamedu: an ancient Indo-Roman trading post",
-    "Chandragupta I and the rise of the Gupta Empire"
+    "Chandragupta I and the rise of the Gupta Empire",
+    "Samudragupta and the Allahabad (Prayagraj) pillar inscription"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -63,7 +64,8 @@
     "मुवेंदिर: संगम युग के तीन मुकुटधारी राजा, चेर, चोल और पांड्य का इतिहास",
     "मुज़िरिस और भारत-रोम व्यापार: जब भारतीय मसालों के बदले रोम ने बहाया सोना",
     "अरिकामेडु: प्राचीन भारत और रोमन साम्राज्य का ऐतिहासिक व्यापारिक बंदरगाह",
-    "चंद्रगुप्त प्रथम और गुप्त साम्राज्य का उदय: स्वर्ण युग की ऐतिहासिक शुरुआत"
+    "चंद्रगुप्त प्रथम और गुप्त साम्राज्य का उदय: स्वर्ण युग की ऐतिहासिक शुरुआत",
+    "समुद्रगुप्त और प्रयाग प्रशस्ति: गुप्त साम्राज्य के महान विजेता का संपूर्ण इतिहास"
   ],
   "videos": [
     {
@@ -312,6 +314,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 12.06,
       "title": "चंद्रगुप्त प्रथम और गुप्त साम्राज्य का उदय: स्वर्ण युग की ऐतिहासिक शुरुआत",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Samudragupta and the Allahabad (Prayagraj) pillar inscription",
+      "date": "2026-12-21",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 12.05,
+      "title": "समुद्रगुप्त और प्रयाग प्रशस्ति: गुप्त साम्राज्य के महान विजेता का संपूर्ण इतिहास",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
