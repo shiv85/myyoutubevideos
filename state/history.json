@@ -34,7 +34,8 @@
     "Samudragupta and the Allahabad (Prayagraj) pillar inscription",
     "Chandragupta II Vikramaditya and the Iron Pillar of Delhi",
     "Why the Iron Pillar of Delhi does not rust",
-    "Aryabhata and ancient Indian astronomy"
+    "Aryabhata and ancient Indian astronomy",
+    "Zero and the decimal system in ancient India"
   ],
   "titles": [
     "मोहनजोदड़ो: सिंधु घाटी की 4500 साल पुरानी अद्भुत नगर योजना",
@@ -71,7 +72,8 @@
     "समुद्रगुप्त और प्रयाग प्रशस्ति: गुप्त साम्राज्य के महान विजेता का संपूर्ण इतिहास",
     "चंद्रगुप्त द्वितीय विक्रमादित्य और दिल्ली का मेहरौली लौह स्तंभ",
     "दिल्ली के लौह स्तंभ में जंग क्यों नहीं लगता: प्राचीन धातु विज्ञान का वैज्ञानिक सच",
-    "आर्यभट और प्राचीन भारतीय खगोलशास्त्र: शून्य, ग्रह और तारों का ऐतिहासिक विज्ञान"
+    "आर्यभट और प्राचीन भारतीय खगोलशास्त्र: शून्य, ग्रह और तारों का ऐतिहासिक विज्ञान",
+    "शून्य और दशमलव प्रणाली: प्राचीन भारत की गणितीय क्रांति और आर्यभट का इतिहास"
   ],
   "videos": [
     {
@@ -352,6 +354,14 @@
       "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
       "long_minutes": 11.75,
       "title": "आर्यभट और प्राचीन भारतीय खगोलशास्त्र: शून्य, ग्रह और तारों का ऐतिहासिक विज्ञान",
+      "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
+    },
+    {
+      "topic": "Zero and the decimal system in ancient India",
+      "date": "2026-12-25",
+      "long_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/long.mp4",
+      "long_minutes": 11.14,
+      "title": "शून्य और दशमलव प्रणाली: प्राचीन भारत की गणितीय क्रांति और आर्यभट का इतिहास",
       "short_video": "/home/runner/work/myyoutubevideos/myyoutubevideos/output/short.mp4"
     }
   ]
